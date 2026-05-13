@@ -1,0 +1,9 @@
+# Obsidian workspace (personal layout, changes frequently)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# macOS
+.DS_Store
+
+# Welcome template (not needed after initial setup)
+Welcome.md
